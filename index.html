@@ -137,7 +137,7 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); color: var
     <h1>Mohamed Adem <span>Hattay</span></h1>
     <p class="role">Étudiant en Génie Logiciel, orienté Intelligence Artificielle, Machine Learning et Data Science</p>
     <canvas class="trace" id="trace" aria-hidden="true"></canvas>
-    <p class="pitch">En dernière année de Licence à l'ISTIC, je construis des applications complètes autour de la donnée : API Python, bases PostgreSQL, traitement de l'audio et services IA intégrés. Je cherche un stage de fin d'études en IA, Machine Learning ou Data Science.</p>
+    <p class="pitch">En dernière année de Licence à l'ISTIC, je construis des applications complètes autour de la donnée : traitement du langage, analyse de vidéos, API Python et services IA intégrés. Je cherche un stage de fin d'études en IA, Machine Learning ou Data Science.</p>
     <div class="contact">
       <a class="btn primary" href="https://github.com/mohamedademhattay" target="_blank" rel="noopener">GitHub</a>
       <button class="btn" id="copy-mail" type="button">Copier l'email</button>
@@ -157,40 +157,53 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); color: var
       </div>
     </div>
     <div class="projects">
-      <article class="project featured" data-cat="ia web">
-        <div class="kind"><span class="label">Projet PFA · Solo</span><span class="label dom">IA / Data · Full-stack</span></div>
-        <h3>Application mobile e-commerce intelligente de stickers personnalisés</h3>
-        <p>Une plateforme complète conçue et développée seul, en quatre modules indépendants.</p>
+      <article class="project featured" data-cat="ia">
+        <div class="kind"><span class="label">Projet Data Science</span><span class="label dom">IA · NLP · RAG</span></div>
+        <h3>Voyagini, chatbot de voyage multilingue</h3>
+        <p>Un assistant qui comprend le français, l'anglais, l'arabe et le tunisien, et répond à partir de données réelles.</p>
         <ul>
-          <li>Service IA/BI dédié en Python, séparé du backend principal.</li>
-          <li>API REST FastAPI sécurisée par JWT, données sur PostgreSQL avec SQLAlchemy et Alembic.</li>
-          <li>Dashboard d'administration React pour les produits, catégories, devis et commandes.</li>
-          <li>Application mobile client en Flutter, projet mené en approche MVP sur 6 semaines.</li>
+          <li>Transformer (multilingual-e5) fine-tuné sur 35 intentions : F1 macro passé de 0,24 à 0,71 sur un test indépendant.</li>
+          <li>Jeu de 17 600 phrases et extraction d'entités (lieux, dates, budget) : F1 de 0,80.</li>
+          <li>Filtre hors sujet : rejet des pièges passé de 14 % à 74 % en mode par défaut.</li>
+          <li>RAG citant ses sources, API externes, 95 tests automatisés.</li>
         </ul>
-        <div class="stack"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">React</span><span class="tag">TailwindCSS</span><span class="tag">Flutter</span><span class="tag">JWT</span></div>
+        <div class="stack"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Transformers</span><span class="tag">scikit-learn</span><span class="tag">RAG</span><span class="tag">Streamlit</span></div>
+        <a class="code-link" href="https://github.com/mohamedademhattay/voyagini" target="_blank" rel="noopener">Voir le code →</a>
       </article>
 
-      <article class="project" data-cat="ia">
-        <div class="kind"><span class="label">Projet</span><span class="label dom">IA / Audio</span></div>
-        <h3>Indexation vocale de vidéos</h3>
-        <p>Rendre le contenu parlé d'une vidéo cherchable par mots-clés.</p>
+      <article class="project" data-cat="ia web">
+        <div class="kind"><span class="label">Projet en binôme</span><span class="label dom">IA · Vidéo</span></div>
+        <h3>VOCO, moteur de recherche dans les vidéos</h3>
+        <p>Retrouver le moment exact d'une vidéo à partir de quelques mots-clés. Réalisé avec Talel Saadani.</p>
         <ul>
-          <li>Extraction automatique de la piste audio des vidéos.</li>
-          <li>Transcription de la parole en texte, puis indexation par mots-clés.</li>
+          <li>Transcription de la parole avec Whisper, détection d'objets avec YOLO, lecture du texte à l'écran avec EasyOCR.</li>
+          <li>Recherche classée par TF-IDF et tolérante aux fautes de frappe.</li>
         </ul>
-        <div class="stack"><span class="tag">Python</span><span class="tag">Traitement audio</span><span class="tag">Speech-to-text</span></div>
+        <div class="stack"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Whisper</span><span class="tag">YOLOv12</span><span class="tag">EasyOCR</span><span class="tag">MySQL</span></div>
+      </article>
+
+      <article class="project" data-cat="ia web">
+        <div class="kind"><span class="label">Stage PFA · Août 2026</span><span class="label dom">IA / Data · Full-stack</span></div>
+        <h3>Application e-commerce de stickers personnalisés</h3>
+        <p>Plateforme développée en autonomie chez Kernel Solutions and Innovations, en quatre modules.</p>
+        <ul>
+          <li>Recommandation de produits (TF-IDF, similarité cosinus) et prévision des ruptures de stock.</li>
+          <li>API REST FastAPI de 36 endpoints, sécurisée par JWT, avec SQLAlchemy et SQLite.</li>
+          <li>Dashboard d'administration React et application mobile Flutter.</li>
+        </ul>
+        <div class="stack"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">scikit-learn</span><span class="tag">React</span><span class="tag">Flutter</span></div>
       </article>
 
       <article class="project" data-cat="web">
         <div class="kind"><span class="label">Projet</span><span class="label dom">Fintech · Full-stack</span></div>
-        <h3>Plateforme de trading PAMM avec marketplace d'agents</h3>
-        <p>Marketplace PAMM : l'investisseur choisit un agent trader et lui confie une part de son capital.</p>
+        <h3>Marketplace d'agents de trading (PAMM)</h3>
+        <p>Prototype : comparer des agents de trading avant de choisir celui à qui confier un capital.</p>
         <ul>
           <li>Profils d'agents avec rendement mensuel, taux de réussite, drawdown max, encours et commission.</li>
-          <li>API FastAPI asynchrone (SQLAlchemy, asyncpg) sur PostgreSQL, avec endpoints agents et données de marché.</li>
-          <li>Frontend Angular 16 : dashboard, fiche agent, profil, connexion. Services conteneurisés avec Docker Compose.</li>
+          <li>API FastAPI asynchrone (SQLAlchemy, asyncpg) sur PostgreSQL, avec endpoints agents et données de marché simulées.</li>
+          <li>Interface Angular 16 : tableau de bord et fiche agent. Services conteneurisés avec Docker Compose.</li>
         </ul>
-        <div class="stack"><span class="tag">FastAPI</span><span class="tag">Angular</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Docker</span></div>
+        <div class="stack"><span class="tag">FastAPI</span><span class="tag">Angular</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
         <a class="code-link" href="https://github.com/mohamedademhattay/Trading-Platform" target="_blank" rel="noopener">Voir le code →</a>
       </article>
 
@@ -224,11 +237,11 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); color: var
     <div class="skills">
       <div class="skill-group">
         <h3>Langages et données</h3>
-        <div class="stack"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">C</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Redis</span></div>
+        <div class="stack"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">C</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span></div>
       </div>
       <div class="skill-group">
         <h3>IA et data</h3>
-        <div class="stack"><span class="tag">Optimisation SQL</span><span class="tag">Modélisation de données</span><span class="tag">Traitement audio</span><span class="tag">Traitement d'images</span></div>
+        <div class="stack"><span class="tag">PyTorch</span><span class="tag">Transformers</span><span class="tag">RAG</span><span class="tag">scikit-learn</span><span class="tag">Whisper</span><span class="tag">YOLO, OCR</span><span class="tag">Optimisation SQL</span><span class="tag">Modélisation de données</span></div>
       </div>
       <div class="skill-group">
         <h3>Développement</h3>
@@ -245,8 +258,9 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--line); color: var
     <div class="sec-head"><h2 id="h-parcours">Parcours</h2></div>
     <ol class="timeline">
       <li><span class="when">2024 – 2027</span><div><h3>Licence en Génie Logiciel et Systèmes d'Information</h3><p>ISTIC, Tunis</p></div></li>
-      <li><span class="when">Freelance</span><div><h3>Montage vidéo et traitement d'images</h3><p>Missions pour différents clients, du brief à la livraison.</p></div></li>
-      <li><span class="when">Emploi</span><div><h3>Caissier, PREGO</h3><p>Encaissement et relation client dans un environnement à fort flux.</p></div></li>
+      <li><span class="when">Août 2026</span><div><h3>Stage PFA, développement logiciel et IA</h3><p>Kernel Solutions and Innovations, Hammam-Lif</p></div></li>
+      <li><span class="when">Depuis 2024</span><div><h3>Montage vidéo et traitement d'images (freelance)</h3><p>Missions pour différents clients, du brief à la livraison.</p></div></li>
+      <li><span class="when">Depuis mai 2026</span><div><h3>Caissier, PREGO</h3><p>Encaissement et relation client dans un environnement à fort flux.</p></div></li>
       <li><span class="when">2024</span><div><h3>Baccalauréat Mathématiques, mention Bien</h3><p>Tunisie</p></div></li>
     </ol>
   </section>
